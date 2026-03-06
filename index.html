@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Prajna</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:linear-gradient(to bottom,#f7e8ea,#ffffff);
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+/* Password Page */
+
+#lock{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+#lock h2{
+font-family:'Playfair Display',serif;
+color:#b76e79;
+}
+
+input{
+padding:12px 20px;
+border-radius:30px;
+border:1px solid #ddd;
+outline:none;
+font-size:15px;
+}
+
+button{
+margin-top:15px;
+padding:10px 25px;
+border:none;
+border-radius:30px;
+background:#d89ca4;
+color:white;
+font-size:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* Main Page */
+
+#page{
+display:none;
+text-align:center;
+padding:40px 20px;
+}
+
+.photo{
+width:260px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+opacity:0;
+transform:translateY(40px);
+transition:1.2s;
+}
+
+.text{
+max-width:650px;
+margin:auto;
+margin-top:40px;
+font-size:17px;
+line-height:1.8;
+color:#444;
+opacity:0;
+transform:translateY(40px);
+transition:1.5s;
+white-space:pre-line;
+}
+
+/* Bestie Section */
+
+.bestie{
+margin-top:80px;
+opacity:0;
+transform:translateY(40px);
+transition:1.5s;
+}
+
+.bestie h2{
+font-family:'Playfair Display',serif;
+color:#b76e79;
+}
+
+#reply{
+margin-top:20px;
+font-size:18px;
+color:#444;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD PAGE -->
+
+<div id="lock">
+<h2>Enter Password</h2>
+<input type="password" id="pass">
+<button onclick="openPage()">Open</button>
+</div>
+
+<!-- MAIN PAGE -->
+
+<div id="page">
+
+<img src="prajna.jpg" class="photo" id="photo">
+
+<div class="text" id="message">
+
+HAPPYY BRTHDYYYY BABYYY🫶🏼❤️‍🩹....agnee enda kochinn 17 vayas ayiloooo hhaa enthaa parayaa shyooo ninaa pattii parayann vakkukal illaaa😂💯 
+Njnee ninaa cls ilee first day thanee notice cheythee ahnn likee njngl ellarumm cls elee girls ine okkaa nokuvrnnuu appo njnn ninaa kandu likee athrak onum sredichillaa later vtl ethippo enikk suggestion vannuu njnn flw akki but thirich thanillaa 😔 enik aneram cmpy ayal pollanu undayii but 2nd time akkipolum nee akkillaa appo undoo ninaa njnn agnuu veruth cheruthaytti bcss bakki ullore flw akkam jst not me but later ne flwed back🥲 then hindi eda enthoo poyikan vendumm njnn enha thanee theri vilichond vithi enokka paranj message ett nee rpy thann but appo cmpy avann thalparyam ehh illarnuuu😒🥱 hhaa but enthoo sambovichh something special...enthallee njnn eppolum orkumm njnn aa heyy ettarnell Enth ayinee😂 ego mathram win ayinee😎...
+
+Ponnahh aa heyy undell ath nannayii 😂 allel nml eni enganum cmpy ayi ellarnelloo ehh orth nokiyyee babyyy uff eppo enik agne onullaa enik ninaa vayngara isttann like ur my everything 🌍 
+Nee enik eppol priya pette ayirikkumm ..enthaa parayaaa nee oru sambovam thanee💯 nee agneyyaa enha etrakk happy akkan pattane apallolum ninda notification mathi enda face chiri varann ninod mindayal mathi enda half prblm appo thirumm I know? Ath enthanavo agnee avooo but it's special... Enik arodum parayan pattathu ninod paraya enik agne onullahh njnn ninod Enth paraym like my weird dreams varee..😂 
+
+thanks for coming into my life Nee enik eppol nallaaa oru gift prachuttiii🫶🏼 njnn parayyatey brthdyy etri kudi super akkon agrham undh but I have limitation babyy allelum undeloo polichene 
+Sathymm enthoke plan undenu ariyoo.. but nadakullaa 😔but enha kond patana polla eppo chyan pattuluu am sryy babyyy 
+
+HAPPY BIRTHDAY TO U MUTHEYY 🫶🏼💗😘
+ILYSMM..!🥹❤️‍🩹
+
+</div>
+
+<!-- FOREVER BESTIE -->
+
+<div class="bestie" id="bestieSection">
+
+<h2>Forever Besties?</h2>
+
+<button onclick="answer()">Yes, Always 💗</button>
+
+<p id="reply"></p>
+
+</div>
+
+</div>
+
+<script>
+
+function openPage(){
+
+let password=document.getElementById("pass").value;
+
+if(password==="prajna"){
+
+document.getElementById("lock").style.display="none";
+document.getElementById("page").style.display="block";
+
+setTimeout(()=>{
+document.getElementById("photo").classList.add("show");
+},400);
+
+setTimeout(()=>{
+document.getElementById("message").classList.add("show");
+},900);
+
+setTimeout(()=>{
+document.getElementById("bestieSection").classList.add("show");
+},1600);
+
+setTimeout(()=>{
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+},3500);
+
+}else{
+alert("Wrong password");
+}
+
+}
+
+function answer(){
+document.getElementById("reply").innerHTML=
+"Good. Because you're stuck with me forever, Prachutti 💗";
+}
+
+</script>
+
+</body>
+</html>
